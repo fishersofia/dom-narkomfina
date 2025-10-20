@@ -1,0 +1,79 @@
+@import "reset.css";
+@import "layout.css";
+.headOne {
+  font-family: sans-serif;
+  font-size: 21px;
+  font-weight: bold;
+  line-height: 24px;
+  padding-top: 80px;
+  padding-left: 20px;
+}
+.headTwo {
+  font-family: sans-serif;
+  font-size: 17px;
+  font-weight: bold;
+  line-height: 19px;
+  padding-top: 64px;
+  padding-left: 20px;
+}
+.headThree {
+  font-family: sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  line-height: 19px;
+  padding-top: 64px;
+  padding-left: 20px;
+}
+.firstText {
+  font-family: sans-serif;
+  font-size: 12px;
+  color: gray;
+  line-height: 20px;
+  padding-top: 36px;
+  padding-left: 20px;
+}
+.secondText {
+  font-family: sans-serif;
+  font-size: 11px;
+  line-height: 20px;
+  padding-top: 20px;
+  padding-left: 20px;
+}
+.fatText {
+  font-family: sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 23px;
+  padding-top: 56px;
+  padding-left: 20px;
+}
+.blockquote {
+  border-left: 3px solid gray;
+  padding: 20px 20px 20px 17px;
+  margin: 52px 20px;
+  font-style: italic;
+  font-size: 11px;
+  line-height: 23px;
+}
+.listStyle {
+  list-style-position: inside;
+  list-style: decimal;
+  font-family: sans-serif;
+  font-size: 11px;
+  line-height: 23px;
+  margin-left: 20px;
+}
+.listStyle2 {
+  list-style-position: inside;
+  list-style-type: circle;
+  font-family: sans-serif;
+  font-size: 11px;
+  line-height: 23px;
+  margin-left: 20px;
+}
+.headerStyle {
+  padding-left: 20px;
+}
+.span {
+  font-weight: bold;
+}
